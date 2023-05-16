@@ -1,3 +1,4 @@
+![](https://dbdiagram.io/d/64629a83dca9fb07c42128cb)
 # Database Schema
 
 ## `users`
