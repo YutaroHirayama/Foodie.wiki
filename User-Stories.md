@@ -37,3 +37,23 @@
 * As a logged in user, I want to be able to delete reviews I have posted.
   * When I'm logged in:
     * I can delete any of the reviews I have posted.
+
+## Bookmarks
+### Create bookmarks
+* As an authorized user, I want to be able to bookmark restaurants.
+  * When I'm logged in:
+    * I can select a restaurant to add to my bookmark list.
+### Viewing bookmarks
+* As a logged in user, I want to see a list for all of the restaurants I have bookmarked.
+*** Updating reviews
+### Deleting reviews
+* As a logged in user, I want to be able to remove any of the bookmarks from my list.
+
+## Search/filter
+### Create search
+* As an authorized user, I want to be able to search for restaurants.
+  * From the home page, or search page:
+    * I can search or filter for restaurants in a search bar.
+
+### Viewing searches
+* I can view a list of results that match my search conditions.
