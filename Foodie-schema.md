@@ -1,3 +1,2 @@
 
-
-![Foodie schema](https://github.com/YutaroHirayama/Foodie/assets/101540997/c7316a1e-d49b-4661-946d-a0dd04783c31)
+![foodie_schema](https://github.com/YutaroHirayama/Foodie/assets/101540997/0c3dbe2e-3700-4097-9263-0523a3c079ad)
