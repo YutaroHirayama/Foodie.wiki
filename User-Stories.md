@@ -20,7 +20,7 @@
     * I can delete any of the restaurant pages I created.
 
 ## Reviews
-### Create restaurant
+### Create reviews
 * As an authorized user, I want to be able to review any of the restaurants.
   * When I'm logged in:
     * I can create a review for any of the restaurants except ones I own.
