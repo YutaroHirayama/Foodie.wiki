@@ -45,8 +45,7 @@
     * I can select a restaurant to add to my bookmark list.
 ### Viewing bookmarks
 * As a logged in user, I want to see a list for all of the restaurants I have bookmarked.
-*** Updating reviews
-### Deleting reviews
+### Deleting bookmarks
 * As a logged in user, I want to be able to remove any of the bookmarks from my list.
 
 ## Search
