@@ -49,11 +49,11 @@
 ### Deleting reviews
 * As a logged in user, I want to be able to remove any of the bookmarks from my list.
 
-## Search/filter
+## Search
 ### Create search
 * As an authorized user, I want to be able to search for restaurants.
   * From the home page, or search page:
-    * I can search or filter for restaurants in a search bar.
+    * I can search for restaurants in a search bar.
 
 ### Viewing searches
 * I can view a list of results that match my search conditions.
