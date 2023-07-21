@@ -16,17 +16,13 @@
 * Logged in users can edit or delete their reviews/ratings.
 * All users can view all of the reviews on each restaurant page.
 
-## Future Features
-
 ### 4. Bookmarks
 * Logged in users can bookmark restaurants.
 * Logged in users can remove their bookmarks.
 
-### 5. Search/filter
-* All users can search or filter for restaurants.
-* Search will return restaurants that match keywords.
-
-## Bonus Features
+### 5. Search
+* All users can search for restaurants.
+* Search will return restaurants that match name or keywords.
 
 ### AWS Implementation
 * Logged in users can upload images to their restaurant pages or reviews.
